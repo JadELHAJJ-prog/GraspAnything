@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" font-family="monospace" font-size="12">
+  <rect width="700" height="340" fill="#0d1117"/>
+
+  <!-- Title -->
+  <text x="350" y="24" fill="#94a3b8" text-anchor="middle" font-size="13" font-weight="bold">Pinhole Camera Back-Projection</text>
+
+  <!-- Camera origin -->
+  <circle cx="80" cy="200" r="6" fill="#ef4444"/>
+  <text x="80" y="225" fill="#fca5a5" text-anchor="middle" font-size="11">camera</text>
+  <text x="80" y="238" fill="#fca5a5" text-anchor="middle" font-size="11">origin</text>
+
+  <!-- Image plane (vertical line) -->
+  <line x1="230" y1="100" x2="230" y2="300" stroke="#3b82f6" stroke-width="2"/>
+  <text x="230" y="90" fill="#93c5fd" text-anchor="middle" font-size="11">image plane</text>
+  <text x="230" y="315" fill="#64748b" text-anchor="middle" font-size="10">Z = f  (focal length)</text>
+
+  <!-- Focal length label -->
+  <line x1="80" y1="310" x2="230" y2="310" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="155" y="325" fill="#64748b" text-anchor="middle" font-size="10">fx pixels</text>
+
+  <!-- Principal point (cx, cy) marker on image plane -->
+  <circle cx="230" cy="200" r="4" fill="#f59e0b"/>
+  <text x="248" y="196" fill="#fcd34d" font-size="10">(cx, cy)</text>
+  <text x="248" y="208" fill="#64748b" font-size="10">principal pt</text>
+
+  <!-- Pixel (u, v) on image plane -->
+  <circle cx="230" cy="145" r="4" fill="#10b981"/>
+  <text x="248" y="141" fill="#6ee7b7" font-size="10">(u, v)</text>
+  <text x="248" y="153" fill="#64748b" font-size="10">pixel</text>
+
+  <!-- v - cy offset -->
+  <line x1="215" y1="145" x2="215" y2="200" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="202" y="175" fill="#64748b" text-anchor="middle" font-size="9">v - cy</text>
+
+  <!-- Ray from camera to pixel and beyond -->
+  <line x1="80" y1="200" x2="570" y2="112" stroke="#334155" stroke-width="1" stroke-dasharray="5,4"/>
+
+  <!-- 3D point on the ray -->
+  <circle cx="490" cy="130" r="6" fill="#8b5cf6"/>
+  <text x="506" y="124" fill="#c4b5fd" font-size="11">(X, Y, Z)</text>
+  <text x="506" y="137" fill="#64748b" font-size="10">3D point</text>
+
+  <!-- Z depth arrow (horizontal) -->
+  <line x1="80" y1="270" x2="490" y2="270" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="80" y1="260" x2="80" y2="280" stroke="#475569" stroke-width="1"/>
+  <line x1="490" y1="260" x2="490" y2="280" stroke="#475569" stroke-width="1"/>
+  <text x="285" y="285" fill="#64748b" text-anchor="middle" font-size="10">Z  (metric depth in metres)</text>
+
+  <!-- Y offset in 3D -->
+  <line x1="490" y1="130" x2="490" y2="200" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="475" y="170" fill="#64748b" text-anchor="end" font-size="9">Y</text>
+
+  <!-- Formula box -->
+  <rect x="30" y="30" width="200" height="58" rx="4" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="130" y="48"  fill="#fcd34d" text-anchor="middle" font-size="11" font-weight="bold">Back-projection</text>
+  <text x="130" y="64"  fill="#94a3b8" text-anchor="middle" font-size="11">X = (u - cx) * Z / fx</text>
+  <text x="130" y="79"  fill="#94a3b8" text-anchor="middle" font-size="11">Y = (v - cy) * Z / fy</text>
+</svg>

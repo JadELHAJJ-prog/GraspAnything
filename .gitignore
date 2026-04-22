@@ -1,0 +1,25 @@
+# installation artifacts (users set these up themselves, see README)
+weights/
+vendor/
+
+# pipeline outputs (generated per-user, not source)
+demo/outputs/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# HuggingFace model cache
+.cache/

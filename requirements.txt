@@ -1,0 +1,43 @@
+# GraspAnything dependencies
+# Install PyTorch first with the CUDA index URL:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# Install SAM 2 from source:
+#   pip install git+https://github.com/facebookresearch/sam2.git
+#
+# Install GroundingDINO from vendor/:
+#   pip install -e vendor/GroundingDINO --no-build-isolation --no-deps
+
+# Deep learning
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+accelerate==1.13.0
+safetensors==0.7.0
+transformers==5.5.4
+tokenizers==0.22.2
+
+# Vision models
+timm==1.0.26
+addict==2.4.0
+
+# 3D processing
+open3d==0.19.0
+
+# Image processing
+opencv-python==4.13.0.92
+pillow==12.1.1
+
+# Scientific computing
+numpy==2.4.3
+
+# Utilities
+supervision==0.27.0.post2
+huggingface_hub==1.11.0
+matplotlib==3.10.8
+
+# Jupyter
+jupyter==1.1.1
+jupyterlab==4.5.6
+ipykernel==7.2.0
+nbformat==5.10.4

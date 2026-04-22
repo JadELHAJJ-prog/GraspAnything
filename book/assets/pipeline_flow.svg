@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" font-family="monospace" font-size="13">
+  <!-- Background -->
+  <rect width="900" height="160" fill="#0d1117"/>
+
+  <!-- Stage boxes -->
+  <!-- Detect -->
+  <rect x="20"  y="40" width="140" height="80" rx="6" fill="#1a2332" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="90"  y="72" fill="#93c5fd" text-anchor="middle" font-weight="bold">DETECT</text>
+  <text x="90"  y="90" fill="#64748b" text-anchor="middle" font-size="11">Grounded-DINO</text>
+  <text x="90"  y="108" fill="#94a3b8" text-anchor="middle" font-size="11">bounding box</text>
+
+  <!-- Arrow 1 -->
+  <line x1="160" y1="80" x2="190" y2="80" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="190,75 200,80 190,85" fill="#475569"/>
+
+  <!-- Segment -->
+  <rect x="200" y="40" width="140" height="80" rx="6" fill="#1a2332" stroke="#10b981" stroke-width="1.5"/>
+  <text x="270" y="72" fill="#6ee7b7" text-anchor="middle" font-weight="bold">SEGMENT</text>
+  <text x="270" y="90" fill="#64748b" text-anchor="middle" font-size="11">SAM 2</text>
+  <text x="270" y="108" fill="#94a3b8" text-anchor="middle" font-size="11">pixel mask</text>
+
+  <!-- Arrow 2 -->
+  <line x1="340" y1="80" x2="370" y2="80" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="370,75 380,80 370,85" fill="#475569"/>
+
+  <!-- Depth -->
+  <rect x="380" y="40" width="140" height="80" rx="6" fill="#1a2332" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="450" y="72" fill="#fcd34d" text-anchor="middle" font-weight="bold">DEPTH</text>
+  <text x="450" y="90" fill="#64748b" text-anchor="middle" font-size="11">Depth Anything V2</text>
+  <text x="450" y="108" fill="#94a3b8" text-anchor="middle" font-size="11">depth map (m)</text>
+
+  <!-- Arrow 3 -->
+  <line x1="520" y1="80" x2="550" y2="80" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="550,75 560,80 550,85" fill="#475569"/>
+
+  <!-- Point Cloud -->
+  <rect x="560" y="40" width="140" height="80" rx="6" fill="#1a2332" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="630" y="72" fill="#c4b5fd" text-anchor="middle" font-weight="bold">POINTCLOUD</text>
+  <text x="630" y="90" fill="#64748b" text-anchor="middle" font-size="11">Open3D</text>
+  <text x="630" y="108" fill="#94a3b8" text-anchor="middle" font-size="11">normal + centroid</text>
+
+  <!-- Arrow 4 -->
+  <line x1="700" y1="80" x2="730" y2="80" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="730,75 740,80 730,85" fill="#475569"/>
+
+  <!-- Grasp -->
+  <rect x="740" y="40" width="140" height="80" rx="6" fill="#1a2332" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="810" y="72" fill="#fca5a5" text-anchor="middle" font-weight="bold">GRASP</text>
+  <text x="810" y="90" fill="#64748b" text-anchor="middle" font-size="11">Shepperd method</text>
+  <text x="810" y="108" fill="#94a3b8" text-anchor="middle" font-size="11">quaternion</text>
+
+  <!-- Input label -->
+  <text x="90" y="25" fill="#475569" text-anchor="middle" font-size="11">image + text</text>
+  <!-- Output label -->
+  <text x="810" y="25" fill="#475569" text-anchor="middle" font-size="11">pose JSON</text>
+</svg>
